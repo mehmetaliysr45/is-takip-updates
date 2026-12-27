@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
+  "versionCode": 4,
+  "versionName": "1.1.2",
   "apkUrl": "https://raw.githubusercontent.com/mehmetaliysr45/is-takip-updates/main/app-release.apk",
-  "releaseNotes": "Güncelleme kontrolü iyileştirildi. APK indirme ve kurulum kontrolleri güçlendirildi."
+  "releaseNotes": "Güncelleme kontrol butonu ana ekranda sürekli görünür hale getirildi."
 }
